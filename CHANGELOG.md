@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased
+
+## v0.4.2 - 2026-12-04
+
+### Tool: changes
+
+- The BD pipeline runs with `cwl-runner --parallel`; its environment includes nodejs.
+- Combined and standardized FASTQ files are `temp()`; `--notemp` keeps them.
+- `fetch_sra` writes fasterq-dump temporary files next to the reads and removes stale prefetch locks.
+
+### Tool: fixes
+
+- `cell_filtering: emptydrops` uses DropletUtils emptyDropsCellRanger for kallisto, alevin and sbg, the method of STARsolo EmptyDrops_CR.
+
+### Paper
+
+- `manuscript_figures.R` draws the manuscript figures.
+- Aligner time and peak memory come from `benchmark_stages.tsv`.
+
 ## v0.4.1 - 2026-11-05
 
 ### Tool: fixes
